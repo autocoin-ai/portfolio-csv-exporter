@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portfolio-csv-exporter"
+version = "0.1.0"
+description = "Normalise exchange trade history into one IRS Form 8949-friendly CSV."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "AutoCoin", email = "admin@autocoin.ai" }]
+keywords = ["crypto", "trading", "taxes", "form-8949", "binance", "kraken", "alpaca", "csv"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+
+[project.urls]
+Homepage = "https://autocoin.ai"
+Repository = "https://github.com/autocoin-ai/portfolio-csv-exporter"
+
+[project.scripts]
+portfolio-csv-exporter = "portfolio_csv_exporter.cli:main"
+
+[tool.setuptools]
+packages = ["portfolio_csv_exporter"]
